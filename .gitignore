@@ -1,0 +1,15 @@
+# Godot 4 import cache and generated files
+.godot/
+# Exported builds
+build/
+export/
+*.exe
+*.pck
+*.zip
+# Editor / OS noise
+.vscode/
+.idea/
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,2 @@
+# Screenshots are documentation, not game assets: keep Godot from importing them
+# (they are still written here by tests/screenshot.gd).
