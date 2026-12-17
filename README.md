@@ -14,6 +14,36 @@ models, textures or audio files are used anywhere. See
 
 ---
 
+## How this was made
+
+This was an experiment, not a project built the usual way. I wrote a detailed
+brief and handed it to an AI coding agent (**Hermes Agent**, Nous Research),
+which designed and implemented the game: ~5,300 lines of GDScript, GLSL and
+Python, including all of the procedural art and the synthesised soundtrack.
+
+I published it because the product genuinely turned out good. "Vibe coded" is
+accurate about the *intent* — throw an ambitious brief at a model and see what
+comes back — but it is not accurate about the process, because the output was
+verified rather than assumed:
+
+| Role | Who |
+|---|---|
+| Brief, play-testing, bug reports, decision to ship | me |
+| Design, code, procedural art, audio synthesis | the agent |
+| Verification: regression suite, performance soak, screenshot review | the agent, driven by the brief |
+
+That verification caught real defects before release: pooled hazards that
+crashed the player on every run start, HUD counters that compounded until they
+grew off-screen, menu panels rendering off-centre, and a world that kept running
+behind the game-over screen. Each one is now pinned by a regression check, and
+the two gameplay bugs I found by playing are the reason the suite exists at all.
+
+Read it as a data point on what one agent session can produce under a
+"no third-party assets" constraint — and on how much of the real work is
+*checking* the output rather than writing it.
+
+---
+
 ## Controls
 
 | Action | Keyboard | Gamepad | Touch / mouse |
@@ -240,3 +270,6 @@ Latest measured results on this machine (RTX 4060 Laptop, 1600×900, vsync off):
 
 See [ASSET_CREDITS.md](ASSET_CREDITS.md) — every asset is procedurally generated
 in this project; the only third-party component is the Godot engine itself.
+
+This game was designed and written by an AI coding agent from a human brief, then
+play-tested and verified by hand — see [How this was made](#how-this-was-made).

@@ -73,7 +73,19 @@ Surfers — are used, referenced or redistributed here.** All names, signage tex
 ("NEON", "RUSH", "METRO", "GRID 7", …), colours and geometry in this project are
 original.
 
-## 7. Verification
+## 7. Code and documentation provenance
+
+| Component | Author |
+|---|---|
+| GDScript, GLSL sky shader, test harnesses, `tools/generate_audio.py`, all documentation | Written by **Hermes Agent** (an AI coding agent, Nous Research) from a written brief, in a single session |
+| The brief, play-testing, bug reports, and the decision to publish | The repository owner |
+
+The project was created as an experiment in AI-assisted development. Verification
+(automated regression suite, performance soak and rendered-screenshot review) was
+part of the brief, and the defects it found are documented in the README. No code
+was copied from any other project, and no third-party assets are included.
+
+## 8. Verification
 
 Everything listed above is included in this repository, so the asset manifest can
 be checked directly:

@@ -29,7 +29,7 @@ Godot Engine 4.8 (MIT licence) — https://godotengine.org
 Inspired by the endless-runner genre; no copyrighted assets or code from any
 commercial game are included.
 
-[center][color=#8f97c9]Made as a self-contained course project.[/color][/center]
+[center][color=#8f97c9]Built by an AI agent from a human brief — then play-tested and verified by hand.[/color][/center]
 """
 
 
